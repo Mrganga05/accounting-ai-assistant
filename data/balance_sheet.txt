@@ -1,0 +1,5 @@
+A balance sheet is a financial statement that provides a snapshot of a company's financial position at a specific point in time. It lists what the business owns (assets), what it owes (liabilities), and the owners' equity.
+
+The balance sheet follows the fundamental accounting equation: Assets = Liabilities + Equity. Assets include current assets like cash and accounts receivable, and non-current assets like property and equipment. Liabilities include short-term debts and long-term loans. Equity represents the shareholders' ownership stake.
+
+Balance sheets help investors, creditors, and management assess a company's liquidity, solvency, and overall financial health. Comparing balance sheets across periods reveals trends in growth and debt management. It is one of the three core financial statements alongside the income statement and cash flow statement.

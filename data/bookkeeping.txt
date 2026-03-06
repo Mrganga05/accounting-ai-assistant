@@ -1,0 +1,5 @@
+Bookkeeping is the systematic process of recording all financial transactions made by a business. It forms the foundation of any accounting system and ensures that every dollar earned or spent is tracked accurately.
+
+Bookkeeping tasks include recording sales, purchases, receipts, and payments into journals and ledgers. Common tools used are double-entry bookkeeping systems, where every transaction affects at least two accounts — a debit and a credit — keeping the books balanced.
+
+Accurate bookkeeping helps businesses understand their financial health, prepare tax returns, and make informed decisions. It reduces the risk of errors and fraud. Small businesses often use software like QuickBooks or Excel, while larger organizations deploy enterprise resource planning (ERP) systems. Consistent bookkeeping is essential for long-term business success.

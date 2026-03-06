@@ -1,0 +1,5 @@
+A Profit and Loss (P&L) statement, also called an income statement, summarizes a business's revenues, costs, and expenses over a specific accounting period — monthly, quarterly, or annually. It shows whether a company made a profit or incurred a loss.
+
+The P&L statement starts with total revenue (sales), then subtracts the cost of goods sold (COGS) to calculate gross profit. Operating expenses such as salaries, rent, and utilities are then deducted to arrive at operating income. After accounting for taxes and interest, the final figure is net profit or net loss.
+
+Business owners and investors use P&L statements to evaluate financial performance, identify inefficiencies, and make strategic decisions. It is one of the three core financial statements used in business accounting.

@@ -1,0 +1,5 @@
+An invoice is a commercial document issued by a seller to a buyer, detailing the products or services provided and the amount owed. It serves as a formal request for payment and is a key document in business accounting.
+
+A standard invoice includes the seller's and buyer's information, a unique invoice number, the date of issue, a description of goods or services, quantities, unit prices, taxes, and the total amount due, along with payment terms such as "Net 30" (payment due within 30 days).
+
+Invoices help businesses track accounts receivable, manage cash flow, and maintain accurate financial records. They are also essential for tax compliance and auditing. Digital invoicing tools like FreshBooks and Zoho streamline the billing process for modern businesses.

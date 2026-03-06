@@ -1,0 +1,5 @@
+A cash flow statement tracks the movement of cash in and out of a business over a specific period. It shows how well a company generates cash to pay its debts and fund its operations and investments.
+
+The statement is divided into three sections: operating activities (cash from core business operations like sales and payments), investing activities (cash spent on or received from assets like equipment or investments), and financing activities (cash from loans, repayments, or equity issuance).
+
+A positive cash flow indicates a business can sustain itself and grow, while negative cash flow signals potential liquidity problems. Even profitable businesses can fail if they run out of cash. The cash flow statement, combined with the balance sheet and income statement, gives a complete picture of a company's financial health.
